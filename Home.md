@@ -1,1 +1,3 @@
 Android Auto is a mobile app developed by Google to mirror features from an Android device, such as a smartphone, to a car's compatible in-dash information and entertainment head unit.
+
+Android Auto takes the features you love about your Android-powered smartphone and puts them directly in your car’s dashboard by overriding the native infotainment system. It displays information on a familiar, easy-to-use interface with cards you can swipe out of the way, legible menus, and large icons
